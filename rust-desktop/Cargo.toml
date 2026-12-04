@@ -1,0 +1,18 @@
+[package]
+name = "nguennguen-desktop"
+version = "1.6.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = ["default_fonts", "glow", "persistence", "wayland", "x11"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+rust_xlsxwriter = "0.105.0"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+base64 = "0.22"
+sha2 = "0.10"
+getrandom = "0.4"
+url = "2"
+webbrowser = "1"
